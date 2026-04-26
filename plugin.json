@@ -1,0 +1,14 @@
+{
+    "id": "botble/goglam-myfatoorah",
+    "name": "Goglam Myfatoorah",
+    "namespace": "Botble\\GoglamMyfatoorah\\",
+    "provider": "Botble\\GoglamMyfatoorah\\Providers\\GoglamMyfatoorahServiceProvider",
+    "author": "Ahmed Hamdy",
+    "url": "",
+    "version": "1.0.0",
+    "description": "Integration With MyFatoorah Payment Method",
+    "minimum_core_version": "7.4.7",
+    "require": [
+        "botble/payment"
+    ]
+}
